@@ -1,0 +1,1 @@
+[Factions](https://github.com/Endless-Sky-Pirate-Campaign/endless-sky/wiki/faction information)
