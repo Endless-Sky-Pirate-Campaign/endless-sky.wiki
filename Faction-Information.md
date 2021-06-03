@@ -83,7 +83,9 @@ Lightspeed's executive cadre are a proper den of vipers, and ascension is usuall
 ## Historical background
 ### Formation
 ### Evolution
+### Today
 ## Current status
+### Demographics
 ### Relationships
 ### Tensions and pressures
 ### Projections and possibilities
@@ -98,7 +100,9 @@ Lightspeed's executive cadre are a proper den of vipers, and ascension is usuall
 ## Historical background
 ### Formation
 ### Evolution
+### Today
 ## Current status
+### Demographics
 ### Relationships
 ### Tensions and pressures
 ### Projections and possibilities
@@ -113,7 +117,9 @@ Lightspeed's executive cadre are a proper den of vipers, and ascension is usuall
 ## Historical background
 ### Formation
 ### Evolution
+### Today
 ## Current status
+### Demographics
 ### Relationships
 ### Tensions and pressures
 ### Projections and possibilities
