@@ -10,7 +10,7 @@ By now the surviving Raiders are a thoroughly grizzled bunch, the oldest of thei
 Connected to the Free Worlds more by happenstance than any political desire, the military aspects of the Southern Defense Pact can largely be claimed as part of the Raider legacy; the resulting civilian government, not so much. 
 ## Current status
 
-## Demographics
+### Demographics
 Raiders are a mixed bunch, hailing from all over space and from all corners of the earth. They can usually trace their lineage back to a farming family who moved out to the Dirt Belt on a loan, only to have it all taken away in a foreclosure, or to a mining clan who had their richest fields claim-jumped by the Core Mining Concern. Because of this a large minority match the primarily Caucasian demographics of the Dirt Belt. Raiders are on average at least two decades older than other pirates. Part of this comes from refusal to use child slaves, partly because they're simply survivors of an earlier era.
 
 ### Relationships
