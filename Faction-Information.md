@@ -18,11 +18,27 @@ Lightspeed Logistics are favored targets of the Raiders, as their elite operatio
 
 The Core Mineral Concern and the Raiders tend to simply leave one-another alone, the risks of any operation against the other outweighing any potential gains.
 ### Tensions and pressures
+The Raiders exist largely at the mercy of the communities that host them; if not for the shelter of these Dirt Belt worlds, they would either have to fall in with the more brutal variety of pirate whom they consider with distaste, or abandon their life of freedom and self-determination and become wage-laborers. As such, they're accountable to the local government and people; not legally, but as a matter of survival.
+
+Piracy and maintaining the goodwill of one's community are not as compatible in this era as it was in the last. With a strong Navy patrolling near earth and the paradise planets, and the Syndicate's militarized security forces, every year raids become more costly and risky. Many Raiders wonder if they can even maintain existence outside the law without needing to turn on those closer to home.
+
+The more industrialized Rim planets of the Free Worlds tend to consider the Raiders an obsolete historical relic, and would prefer to see the militia that they helped train replaced with a professional army. The Raiders know that this would mean an end to their way of life and current prestige, and would remove their usefulness to the Free Worlds - likely paving a way for legal prosecution for their activities. To the extent that the Raiders are involved in politics, it's to ensure that the Free Worlds remain militarily decentralized.
 ### Projections and possibilities
+Should the Free Worlds continue to move towards a professional military, certain Raiders would prefer to incite a rebellion through their militia contacts rather than see themselves become obsolete.
+
+It's likely that the days are of the Raiders are simply coming to an end, and the most they can hope for is to peacefully fade into either legend or obscurity. How this end is faced, and whether extraordinary measures are taken to preserve their relevance, are the real questions.
 ## Key actors and agents
 ## For writers and developers
 ### Themes and motivations
+The story of the Raiders is driven by an adherence to a code of honor that allowed them to persist through a change of era. Themes surrounding this faction are primarily about how the characters handle changing circumstances that force them to change radically; to abandon one way of living and embrace another, or to be forced out - and the lengths they'll go to to prevent that change or adapt.
+
+INTEGRITY and COMMUNITY OBLIGATIONS are the foundation of the current Raiders - they only exist because of the mutually beneficial relationships from the old age of piracy that they were able to leverage into permanent residence once things changed.
+
+INTEGRITY and BRINKSMANSHIP are the major themes the player will face when interacting with the Raiders. Have they done terrible things that pushed them into contact with these pirates? We know the player has not alienated the inhabitants of the Free Worlds to enter into this storyline, so a shred of mercy must be within their character - they prey upon predators themselves, or at least leave the innocent (merchants) alone. How far will the player go to prove their worth? How far will they go to maintain their position once it's secured? Will they perform monstrous actions in order to save their new home and friends?
 ### Storytelling considerations
+The Raiders may very well tie into the Wolf Pack plot, being agents of the Free Worlds who are nonetheless less constrained by any sort of civil oversight.
+
+The raiders may be of utility to any storyline that requires "honorable thieves", or pirates who are, for whatever reason, unwilling to cross lines that their plundering brethren might, or that simply wants to examine how people face the end of an era and handle entry into the next.
 
 ***
 
