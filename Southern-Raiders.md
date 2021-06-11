@@ -1,4 +1,3 @@
-# Southern Raiders
 ## Historical background
 ### Formation
 The raiders are not an organization, but rather a loose network of former pirates from an earlier era and their trusted confederates, descendants, and proteges. Roughly 100-150 years ago, while the Dirt Belt was still newly settled, Raiders formed an integral part of colonial economy: they garnered for farmers that which they could not afford from foreign shores. Knowing better than to prey upon their customer base and the worlds that offered them haven, these pirates would venture forth into Syndicate or Republic territory, prey upon shipping there, and return south with their loot. While the inhabitants of these impoverished farming worlds were never fully at ease with the outlaws that lived among them, it was nonetheless a mutually beneficial arrangement, and the farmers could at least be counted on not to sell out the raiders.
