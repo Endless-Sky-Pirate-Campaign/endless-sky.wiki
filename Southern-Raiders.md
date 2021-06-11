@@ -10,7 +10,7 @@ Connected to the Free Worlds more by happenstance than any political desire, the
 ## Current status
 
 ### Demographics
-Raiders are a mixed bunch, hailing from all over space and from all corners of the earth. They can usually trace their lineage back to a farming family who moved out to the Dirt Belt on a loan, only to have it all taken away in a foreclosure, or to a mining clan who had their richest fields claim-jumped by the Core Mining Concern. Because of this a large minority match the primarily Caucasian demographics of the Dirt Belt. Raiders are on average at least two decades older than other pirates. Part of this comes from refusal to use child slaves, partly because they're simply survivors of an earlier era.
+Raiders are a mixed bunch, hailing from all over space and from all corners of the earth. They can usually trace their lineage back to a farming family who moved out to the Dirt Belt on a loan, only to have it all taken away in a foreclosure, or to a mining clan who had their richest fields claim-jumped by the Core Mining Concern. Because of this a large minority match the primarily Caucasian demographics of the Dirt Belt, though overall they're less homogenous than the rest of the region they call home. Raiders are on average at least two decades older than other pirates; part of this comes from refusal to use child slaves, partly because they're simply survivors of an earlier era.
 
 ### Relationships
 The Raiders are categorically considered outlaws by the Republic and Syndicate. Extradition or persecution is largely avoided thanks to intercession by civil authorities who employ notable Raiders as militia instructors/Masters at Arms.
@@ -19,9 +19,9 @@ The Raiders have strong ties to the militia of the Southern Defense Pact, with m
 
 The Raiders and Free Worlds enjoy a tenuous relationship, with the former occasionally acting as sanctioned, but disavowable privateers on behalf of the government. No formal connections exist, with the stance of the Free Worlds being that they are, officially, criminals - but not criminals that any resources will be devoted to the control of.
 
-Lightspeed Logistics are favored targets of the Raiders, as their elite operations generally carry valuable cargo, and nobody that the Raiders are accountable to would object to putting the squeeze on Lightspeed.
+[Lightspeed Logistics](https://github.com/Endless-Sky-Pirate-Campaign/endless-sky/wiki/lightspeed-logistics) are favored targets of the Raiders, as their elite operations generally carry valuable cargo, and nobody that the Raiders are accountable to would object to putting the squeeze on Lightspeed.
 
-The Core Mining Concern and the Raiders tend to simply leave one-another alone, the risks of any operation against the other outweighing any potential gains. Great animosity still burns among certain individual captains against the CMC, generally being a matter of wronged ancestors. This usually ends in bloodshed, though encounters remain rare.
+The [Core Mining Concern](https://github.com/Endless-Sky-Pirate-Campaign/endless-sky/wiki/Core-Mining-Concern) and the Raiders tend to simply leave one-another alone, the risks of any operation against the other outweighing any potential gains. Great animosity still burns among certain individual captains against the CMC, generally being a matter of wronged ancestors. This usually ends in bloodshed, though encounters remain rare.
 ### Tensions and pressures
 The Raiders exist largely at the mercy of the communities that host them; if not for the shelter of these Dirt Belt worlds, they would either have to fall in with the more brutal variety of pirate whom they consider with distaste, or abandon their life of freedom and self-determination and become wage-laborers. As such, they're accountable to the local government and people; not legally, but as a matter of survival.
 
