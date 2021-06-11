@@ -37,7 +37,7 @@ It's likely that the days are of the Raiders are simply coming to an end, and th
 ### Themes and motivations
 The story of the Raiders is driven by an adherence to a code of honor that allowed them to persist through a change of era. Themes surrounding this faction are primarily about how the characters handle changing circumstances that force them to change radically; to abandon one way of living and embrace another, or to be forced out - and the lengths they'll go to to prevent that change or adapt.
 
-INTEGRITY and COMMUNITY OBLIGATIONS are the foundation of the current Raiders - they only exist because of the mutually beneficial relationships from the old age of piracy that they were able to leverage into permanent residence once things changed.
+The overall arc of the Raiders confronts how they face dissolution as a shared experience/culture. It's a story of loss and dealing with change.
 
 INTEGRITY and BRINKSMANSHIP are the major themes the player will face when interacting with the Raiders. Have they done terrible things that pushed them into contact with these pirates? We know the player has not alienated the inhabitants of the Free Worlds to enter into this storyline, so a shred of mercy must be within their character - they prey upon predators themselves, or at least leave the innocent (merchants) alone. How far will the player go to prove their worth? How far will they go to maintain their position once it's secured? Will they perform monstrous actions in order to save their new home and friends?
 ### Storytelling considerations
