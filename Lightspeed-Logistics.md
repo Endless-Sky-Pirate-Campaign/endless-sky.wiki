@@ -13,9 +13,9 @@ With the Syndicate now (theoretically) fettered by democratic obligations as mem
 
 The Republic considers Lightspeed to just be another corporation - little more, little less. More progressive members of Republic society generally consider them a brutal, corrupt bunch of bastards, but little political leverage exists to act upon this distaste.
 
-The Raiders and Lightspeed have a history of antagonism stretching back to the 2800s.
+The [Raiders](https://github.com/Endless-Sky-Pirate-Campaign/endless-sky/wiki/Southern-Raiders) and Lightspeed have a history of antagonism stretching back to the 2800s.
 
-Lightspeed, the Syndicate, and the Core Mining Concern (Gienah cartel) all exist as key pillars of the Core's economy - Syndicate refines and sells, Lightspeed transports, and CMC uses slave labor to furnish raw materials at minimal cost. Each would be less than what they are without the other, and while jockeying for prestige and influence mean none will ever truly be allies, the three factions nonetheless enjoy a cordial relationship among the upper levels.
+Lightspeed, the Syndicate, and the [Core Mining Concern](https://github.com/Endless-Sky-Pirate-Campaign/endless-sky/wiki/Core-Mining-Concern) (Gienah cartel) all exist as key pillars of the Core's economy - Syndicate refines and sells, Lightspeed transports, and CMC uses slave labor to furnish raw materials at minimal cost. Each would be less than what they are without the other, and while jockeying for prestige and influence mean none will ever truly be allies, the three factions nonetheless enjoy a cordial relationship among the upper levels.
 
 Lightspeed secretly contracts a small band of Alpha warriors as mercenaries. It's a mutually beneficial arrangement; Lightspeed retains the services of a group of supersoldiers, the Alphas gain access to a galaxy-wide shipping network they can call on for favors, and no questions are asked in either direction. 
 ### Tensions and pressures
