@@ -1,4 +1,3 @@
-## Dossiers
 ### Factions
 * [Raiders](https://github.com/Endless-Sky-Pirate-Campaign/endless-sky/wiki/Southern-Raiders)
 * [Cartel](https://github.com/Endless-Sky-Pirate-Campaign/endless-sky/wiki/Core-Mining-Concern)
