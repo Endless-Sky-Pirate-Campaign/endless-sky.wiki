@@ -22,6 +22,10 @@ Eternal growth pushes Lightspeed ever onwards. Forever accountable to their insa
 Lightspeed's executive cadre are a proper den of vipers, and ascension is usually gained not by working hard or being the brightest, but by being the most ruthless bastard who's willing to step on as many fingers and heads as it takes to climb that corporate ladder. A coveted office in the glittering spires of their headquarters is only ever one moment of disgrace away from being lost. 
 ### Projections and possibilities
 ## Key actors and agents
+### Synergy Seepeia
+Synergy, named for a key virtue in his culture, is the child of two executives, who were in turn the children of executives, an unbroken line of upper-middle or lower-higher management reaching back to the old cradle of humanity. But that's not enough for Synergy. He doesn't just want to work for the people who own things - he wants power of his own, and with the secrets passed on to him by his (some might say mysteriously) deceased mentor, he might just might be able to get what he wants. 
+
+Synergy learned early on that a sincere smile and a pat on the shoulder only makes it easier to sink a knife in when their back is turned. His family's position on the corporate ladder was always maintained by firmly stepping on the fingers of any who would climb up beneath them, and by firmly grasping and clawing at the ankles of the next person higher, and the lessons of this struggle he's taken to heart. As far as he's concerned, other people are just tools to be used as a means to his end - and they're to be made to feel important and valued, because that'll make it just that much easier to keep them working contentedly before they're ultimately replaced.
 ## For writers and developers
 ### Themes and motivations
 ### Storytelling considerations
