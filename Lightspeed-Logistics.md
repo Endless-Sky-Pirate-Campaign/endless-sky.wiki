@@ -8,6 +8,8 @@ Lightspeed enjoys a cordial relationship with the Syndicate, once again effectiv
 ## Current status
 ### Demographics
 The demographics of Lightspeed match that of the Core. The executive class is largely hereditary - not because the position itself is passed from parent to child, but because stagnant social mobility ensures that only the children of executives can attain the education needed to achieve such station. Much like the larger Syndicate, a patriarchal culture pervades. The few women who've made it to the executive spires tend to be under great pressure, and even more prone to nefarious behavior than their male peers who have comparatively less to prove.
+
+Lightspeed's elite mercenary cadre are a motley mix of former police, dishonorably discharged Republic Navy marines, and ex-pirates. Despite (or perhaps because of) their checkered backgrounds, they're a fairly formidable veteran force. 
 ### Relationships
 With the Syndicate now (theoretically) fettered by democratic obligations as members of the Republic and civic governance of their planets, Lightspeed is their go-to for getting things done that are only vaguely legal, or otherwise risk being bad PR if revealed.
 
