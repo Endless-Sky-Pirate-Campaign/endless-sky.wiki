@@ -22,10 +22,10 @@ An outlaw in his early 50s
 
 The black sheep of the family. Incredibly fond of all things piratical, and particularly the aesthetics and trappings of 17th-century seafaring. Unfortunately, he's utterly rubbish in a command position and only vaguely competent at actually handling the day-to-day tasks aboard a ship. Criminal association with the Raiders prevents him from finding more salubrious employment, and so he's effectively given whatever scraps of work or odd jobs Amity can't be bothered with or trusts him not to botch too badly.
 
-Erudition still craves the sort of respect the rest of his family enjoys, and is desperate to prove himself.
+Erudition still craves the sort of respect the rest of his family enjoys, and is desperate to prove himself. This generally only lands him in more trouble.
 ### Julius Pinch
-A Republic Intelligence officer in his early 40s. Has infiltrated the Raiders as a criminal confederate.
+A Republic Intelligence officer in his mid 40s. Has infiltrated the Raiders as a criminal confederate.
 
-Served as a 
+Served as a covert operative during the Republic's destabilization of the Northern Anarchist Alliance, helping to train and arm pirate warlords and support them in their quest to carve out strongholds and fiefdoms. 
 ### Angelica "Blaze" Hobbes
 ### Ernesto "Haunt" Gutierrez
