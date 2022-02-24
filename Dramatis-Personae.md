@@ -25,5 +25,7 @@ The black sheep of the family. Incredibly fond of all things piratical, and part
 Erudition still craves the sort of respect the rest of his family enjoys, and is desperate to prove himself.
 ### Julius Pinch
 A Republic Intelligence officer in his early 40s. Has infiltrated the Raiders as a criminal confederate.
+
+Served as a 
 ### Angelica "Blaze" Hobbes
 ### Ernesto "Haunt" Gutierrez
