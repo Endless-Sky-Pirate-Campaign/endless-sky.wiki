@@ -27,5 +27,15 @@ Erudition still craves the sort of respect the rest of his family enjoys, and is
 A Republic Intelligence officer in his mid 40s. Has infiltrated the Raiders as a criminal confederate.
 
 Served as a covert operative during the Republic's destabilization of the Northern Anarchist Alliance, helping to train and arm pirate warlords and support them in their quest to carve out strongholds and fiefdoms. 
-### Angelica "Blaze" Hobbes
-### Ernesto "Haunt" Gutierrez
+### Angelica "Haunt" Hobbes
+Wealthy scion of a Paradise Worlds clan of capitalists. Temperamental, passionate, and generally slightly unhinged- she's more concerned with chasing excitement than any of the obligations her family imposes. Her family has mostly written her off at this point, and in fact is conspiring get her to kill herself through her own recklessness - it'll save them the legal wrangling of dispossessing her of her shares in the family fortune.
+
+Perennial party-enjoyer back on her homeworld. When increasingly illicit thrills failed to satisfy her, she eventually turned to the greatest adventure of all: becoming a pirate queen. Unfortunately for her, that's not exactly the sort of thing you can just buy your way into.
+
+Fairly smitten with Blaze, her interests are decidedly not requited. She's the one who came up with their code names, insisting that every good pirate has such an appellation.
+### Ernesto "Blaze" Gutierrez
+Haunt's servant and eventual confidante. When the Hobbes family noticed their closeness they concocted a plan: she would be given the tools to allow her to run away from home and indulge in the outlaw's life for profit and thrills. But why stop with just letting her self-destruct? The family had enemies: enemies that could be eliminated by someone working outside the law, rival business interests that could benefit from a bit of sabotage... All they needed was an agent working on their behalf to act as Haunt's handler and voice of reason, ensuring that she could do a reasonable amount of damage before finally meeting her untimely demise.
+
+Ernesto's extended family is only able to live in the Paradise worlds by virtue of a work visa sponsored by the Hobbes clan. Such sponsorship is the only viable path into higher education for the impoverished Gutierrez family, with two of Blaze's younger brothers currently halfway through college. This gave the Hobbes clan all the leverage they needed to enlist Ernesto into their plot: were he to not cooperate, his family's employment would be summarily dismissed and they would all be deported back to miserably squalid Earth. Though he's decidedly displeased with this entire state of affairs and increasingly low on patience for his once-close friend Haunt, he nonetheless acts as a secret intermediary between Blaze's family and the "pirate queen" herself while also ensuring she never bites off more than she can chew.
+
+He's ignorant of the ultimate goal of the Hobbes clan to get Haunt killed, believing that they're instead using her as a mere tool of sabotage. The fact that he's a very disposable witness to a criminal plot is not, however, beyond his knowing. He's desperate to escape, but wants to find the right time.
