@@ -26,7 +26,11 @@ Erudition still craves the sort of respect the rest of his family enjoys, and is
 ### Julius Pinch
 A Republic Intelligence officer in his mid 40s. Has infiltrated the Raiders as a criminal confederate.
 
-Served as a covert operative during the Republic's destabilization of the Northern Anarchist Alliance, helping to train and arm pirate warlords and support them in their quest to carve out strongholds and fiefdoms. 
+Served as a covert operative during the Republic's destabilization of the Northern Anarchist Alliance, helping to train and arm pirate warlords and support them in their quest to carve out strongholds and fiefdoms. Having gained experience in destabilizing organizations and regions from both within and without, he's a trusted deep-cover agent in RI's service. His ultimate goal is to foster distrust between the various coalitions that constitute the Southern Defense Pact / Free Worlds, preventing the rise of a polity that could threaten Republic hegemony - and after the civil war breaks out, to disrupt any existing Southern unity to the fullest extent possible.
+
+The Raiders, unique in their position as semi-sponsored agents of the state (to the extent that they helped foster the existing militia forces) and tolerated outlaws and folk heroes (to at least the fringe farming worlds, reviled as they are by the rimward industrialists), are a key component of this destabilization plan. By playing them against the greater Free Worlds they'll be removed as a counterblanace against the pirate warlords that haunt the southern fringes of the FW, as well as giving FW leadership one more threat to deal with should expulsion of the Raiders necessitate violence.
+
+A warm, charming, and utterly ruthless man. Many members of the Raiders have at least one story of when Julius personally rescued them from some impending misfortune, or was able to leverage his "criminal" contacts to help some plot or another work.
 ### Angelica "Haunt" Hobbes
 Wealthy scion of a Paradise Worlds clan of capitalists. Temperamental, passionate, and generally slightly unhinged- she's more concerned with chasing excitement than any of the obligations her family imposes. Her family has mostly written her off at this point, and in fact is conspiring get her to kill herself through her own recklessness - it'll save them the legal wrangling of dispossessing her of her shares in the family fortune.
 
